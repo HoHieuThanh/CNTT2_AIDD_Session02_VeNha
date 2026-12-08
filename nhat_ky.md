@@ -7,6 +7,7 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 | 1 | A | `8bfa330` | Auto (Codex) | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ sửa thân `filterByStatus`; 3 test phần A qua. Kiểm tra thêm `' Done '` chỉ ra việc đã xong; `ACTIVE`, status thiếu/null/số/không hợp lệ và `done: 'false'` cho kết quả đúng; danh sách gốc không đổi. |
 | 2 | B | `ae46905` | Auto (Codex) | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ sửa `src/report.js`; 2 test phần B và test tiêu đề đếm quá hạn qua. Kiểm tra thêm hạn rỗng/thiếu/ngày sai, `done: 'false'`, tên trống và `now` không hợp lệ. |
 | 3 | C | `7e07b10` | Auto (Codex) | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ sửa thân `renameTask`; 3 test phần C qua. Kiểm tra thêm tiêu đề sai kiểu/rỗng, độ dài 60/61, mã không tồn tại và danh sách gốc không đổi. |
+| - | D | `4057440` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Diff chỉ dựng ba thẻ và lấy số lượng qua `filterByStatus`; hai test phần D qua. Kiểm tra thêm status `ACTIVE`, status không hợp lệ, `done: 'false'` và danh sách đầu vào không đổi. |
 
 ## Yêu cầu đã gửi
 
